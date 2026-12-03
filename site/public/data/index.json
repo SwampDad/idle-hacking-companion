@@ -1,9 +1,441 @@
 {
   "type": "idlehacking_market_data_index",
   "schema_version": 1,
-  "generated_at": "2026-12-02T16:42:35Z",
+  "generated_at": "2026-12-03T18:44:23Z",
   "latest": "latest.json",
   "recent": [
+    {
+      "path": "snapshots/recent/2026-12-02T223400Z.json",
+      "generated_at": "2026-12-02T22:34:00Z",
+      "market_captured_at": "2026-12-02T22:34:00.713Z",
+      "commodity_count": 19,
+      "commodities_with_books": 19,
+      "pricing_status": "ok",
+      "volume_status": "partial"
+    },
+    {
+      "path": "snapshots/recent/2026-12-02T223323Z.json",
+      "generated_at": "2026-12-02T22:33:23Z",
+      "market_captured_at": "2026-12-02T22:33:23.578Z",
+      "commodity_count": 19,
+      "commodities_with_books": 0,
+      "pricing_status": "missing",
+      "volume_status": "unavailable"
+    },
+    {
+      "path": "snapshots/recent/2026-12-02T221900Z.json",
+      "generated_at": "2026-12-02T22:19:00Z",
+      "market_captured_at": "2026-12-02T22:19:00.689Z",
+      "commodity_count": 19,
+      "commodities_with_books": 19,
+      "pricing_status": "ok",
+      "volume_status": "partial"
+    },
+    {
+      "path": "snapshots/recent/2026-12-02T221823Z.json",
+      "generated_at": "2026-12-02T22:18:23Z",
+      "market_captured_at": "2026-12-02T22:18:23.577Z",
+      "commodity_count": 19,
+      "commodities_with_books": 0,
+      "pricing_status": "missing",
+      "volume_status": "unavailable"
+    },
+    {
+      "path": "snapshots/recent/2026-12-02T220400Z.json",
+      "generated_at": "2026-12-02T22:04:00Z",
+      "market_captured_at": "2026-12-02T22:04:00.722Z",
+      "commodity_count": 19,
+      "commodities_with_books": 19,
+      "pricing_status": "ok",
+      "volume_status": "partial"
+    },
+    {
+      "path": "snapshots/recent/2026-12-02T220323Z.json",
+      "generated_at": "2026-12-02T22:03:23Z",
+      "market_captured_at": "2026-12-02T22:03:23.569Z",
+      "commodity_count": 19,
+      "commodities_with_books": 0,
+      "pricing_status": "missing",
+      "volume_status": "unavailable"
+    },
+    {
+      "path": "snapshots/recent/2026-12-02T214900Z.json",
+      "generated_at": "2026-12-02T21:49:00Z",
+      "market_captured_at": "2026-12-02T21:49:00.704Z",
+      "commodity_count": 19,
+      "commodities_with_books": 19,
+      "pricing_status": "ok",
+      "volume_status": "partial"
+    },
+    {
+      "path": "snapshots/recent/2026-12-02T214823Z.json",
+      "generated_at": "2026-12-02T21:48:23Z",
+      "market_captured_at": "2026-12-02T21:48:23.569Z",
+      "commodity_count": 19,
+      "commodities_with_books": 0,
+      "pricing_status": "missing",
+      "volume_status": "unavailable"
+    },
+    {
+      "path": "snapshots/recent/2026-12-02T213400Z.json",
+      "generated_at": "2026-12-02T21:34:00Z",
+      "market_captured_at": "2026-12-02T21:34:00.709Z",
+      "commodity_count": 19,
+      "commodities_with_books": 19,
+      "pricing_status": "ok",
+      "volume_status": "partial"
+    },
+    {
+      "path": "snapshots/recent/2026-12-02T213323Z.json",
+      "generated_at": "2026-12-02T21:33:23Z",
+      "market_captured_at": "2026-12-02T21:33:23.571Z",
+      "commodity_count": 19,
+      "commodities_with_books": 0,
+      "pricing_status": "missing",
+      "volume_status": "unavailable"
+    },
+    {
+      "path": "snapshots/recent/2026-12-02T211900Z.json",
+      "generated_at": "2026-12-02T21:19:00Z",
+      "market_captured_at": "2026-12-02T21:19:00.727Z",
+      "commodity_count": 19,
+      "commodities_with_books": 19,
+      "pricing_status": "ok",
+      "volume_status": "partial"
+    },
+    {
+      "path": "snapshots/recent/2026-12-02T211823Z.json",
+      "generated_at": "2026-12-02T21:18:23Z",
+      "market_captured_at": "2026-12-02T21:18:23.568Z",
+      "commodity_count": 19,
+      "commodities_with_books": 0,
+      "pricing_status": "missing",
+      "volume_status": "unavailable"
+    },
+    {
+      "path": "snapshots/recent/2026-12-02T210400Z.json",
+      "generated_at": "2026-12-02T21:04:00Z",
+      "market_captured_at": "2026-12-02T21:04:00.742Z",
+      "commodity_count": 19,
+      "commodities_with_books": 19,
+      "pricing_status": "ok",
+      "volume_status": "partial"
+    },
+    {
+      "path": "snapshots/recent/2026-12-02T210323Z.json",
+      "generated_at": "2026-12-02T21:03:23Z",
+      "market_captured_at": "2026-12-02T21:03:23.578Z",
+      "commodity_count": 19,
+      "commodities_with_books": 0,
+      "pricing_status": "missing",
+      "volume_status": "unavailable"
+    },
+    {
+      "path": "snapshots/recent/2026-12-02T204900Z.json",
+      "generated_at": "2026-12-02T20:49:00Z",
+      "market_captured_at": "2026-12-02T20:49:00.699Z",
+      "commodity_count": 19,
+      "commodities_with_books": 19,
+      "pricing_status": "ok",
+      "volume_status": "partial"
+    },
+    {
+      "path": "snapshots/recent/2026-12-02T204823Z.json",
+      "generated_at": "2026-12-02T20:48:23Z",
+      "market_captured_at": "2026-12-02T20:48:23.565Z",
+      "commodity_count": 19,
+      "commodities_with_books": 0,
+      "pricing_status": "missing",
+      "volume_status": "unavailable"
+    },
+    {
+      "path": "snapshots/recent/2026-12-02T203400Z.json",
+      "generated_at": "2026-12-02T20:34:00Z",
+      "market_captured_at": "2026-12-02T20:34:00.712Z",
+      "commodity_count": 19,
+      "commodities_with_books": 19,
+      "pricing_status": "ok",
+      "volume_status": "partial"
+    },
+    {
+      "path": "snapshots/recent/2026-12-02T203323Z.json",
+      "generated_at": "2026-12-02T20:33:23Z",
+      "market_captured_at": "2026-12-02T20:33:23.576Z",
+      "commodity_count": 19,
+      "commodities_with_books": 0,
+      "pricing_status": "missing",
+      "volume_status": "unavailable"
+    },
+    {
+      "path": "snapshots/recent/2026-12-02T201900Z.json",
+      "generated_at": "2026-12-02T20:19:00Z",
+      "market_captured_at": "2026-12-02T20:19:00.731Z",
+      "commodity_count": 19,
+      "commodities_with_books": 19,
+      "pricing_status": "ok",
+      "volume_status": "partial"
+    },
+    {
+      "path": "snapshots/recent/2026-12-02T201823Z.json",
+      "generated_at": "2026-12-02T20:18:23Z",
+      "market_captured_at": "2026-12-02T20:18:23.574Z",
+      "commodity_count": 19,
+      "commodities_with_books": 0,
+      "pricing_status": "missing",
+      "volume_status": "unavailable"
+    },
+    {
+      "path": "snapshots/recent/2026-12-02T200400Z.json",
+      "generated_at": "2026-12-02T20:04:00Z",
+      "market_captured_at": "2026-12-02T20:04:00.717Z",
+      "commodity_count": 19,
+      "commodities_with_books": 19,
+      "pricing_status": "ok",
+      "volume_status": "partial"
+    },
+    {
+      "path": "snapshots/recent/2026-12-02T200323Z.json",
+      "generated_at": "2026-12-02T20:03:23Z",
+      "market_captured_at": "2026-12-02T20:03:23.587Z",
+      "commodity_count": 19,
+      "commodities_with_books": 0,
+      "pricing_status": "missing",
+      "volume_status": "unavailable"
+    },
+    {
+      "path": "snapshots/recent/2026-12-02T194900Z.json",
+      "generated_at": "2026-12-02T19:49:00Z",
+      "market_captured_at": "2026-12-02T19:49:00.752Z",
+      "commodity_count": 19,
+      "commodities_with_books": 19,
+      "pricing_status": "ok",
+      "volume_status": "partial"
+    },
+    {
+      "path": "snapshots/recent/2026-12-02T194823Z.json",
+      "generated_at": "2026-12-02T19:48:23Z",
+      "market_captured_at": "2026-12-02T19:48:23.583Z",
+      "commodity_count": 19,
+      "commodities_with_books": 0,
+      "pricing_status": "missing",
+      "volume_status": "unavailable"
+    },
+    {
+      "path": "snapshots/recent/2026-12-02T193400Z.json",
+      "generated_at": "2026-12-02T19:34:00Z",
+      "market_captured_at": "2026-12-02T19:34:00.802Z",
+      "commodity_count": 19,
+      "commodities_with_books": 19,
+      "pricing_status": "ok",
+      "volume_status": "partial"
+    },
+    {
+      "path": "snapshots/recent/2026-12-02T193323Z.json",
+      "generated_at": "2026-12-02T19:33:23Z",
+      "market_captured_at": "2026-12-02T19:33:23.577Z",
+      "commodity_count": 19,
+      "commodities_with_books": 0,
+      "pricing_status": "missing",
+      "volume_status": "unavailable"
+    },
+    {
+      "path": "snapshots/recent/2026-12-02T191900Z.json",
+      "generated_at": "2026-12-02T19:19:00Z",
+      "market_captured_at": "2026-12-02T19:19:00.733Z",
+      "commodity_count": 19,
+      "commodities_with_books": 19,
+      "pricing_status": "ok",
+      "volume_status": "partial"
+    },
+    {
+      "path": "snapshots/recent/2026-12-02T191823Z.json",
+      "generated_at": "2026-12-02T19:18:23Z",
+      "market_captured_at": "2026-12-02T19:18:23.574Z",
+      "commodity_count": 19,
+      "commodities_with_books": 0,
+      "pricing_status": "missing",
+      "volume_status": "unavailable"
+    },
+    {
+      "path": "snapshots/recent/2026-12-02T190400Z.json",
+      "generated_at": "2026-12-02T19:04:00Z",
+      "market_captured_at": "2026-12-02T19:04:00.694Z",
+      "commodity_count": 19,
+      "commodities_with_books": 19,
+      "pricing_status": "ok",
+      "volume_status": "partial"
+    },
+    {
+      "path": "snapshots/recent/2026-12-02T190323Z.json",
+      "generated_at": "2026-12-02T19:03:23Z",
+      "market_captured_at": "2026-12-02T19:03:23.595Z",
+      "commodity_count": 19,
+      "commodities_with_books": 0,
+      "pricing_status": "missing",
+      "volume_status": "unavailable"
+    },
+    {
+      "path": "snapshots/recent/2026-12-02T184900Z.json",
+      "generated_at": "2026-12-02T18:49:00Z",
+      "market_captured_at": "2026-12-02T18:49:00.688Z",
+      "commodity_count": 19,
+      "commodities_with_books": 19,
+      "pricing_status": "ok",
+      "volume_status": "partial"
+    },
+    {
+      "path": "snapshots/recent/2026-12-02T184823Z.json",
+      "generated_at": "2026-12-02T18:48:23Z",
+      "market_captured_at": "2026-12-02T18:48:23.576Z",
+      "commodity_count": 19,
+      "commodities_with_books": 0,
+      "pricing_status": "missing",
+      "volume_status": "unavailable"
+    },
+    {
+      "path": "snapshots/recent/2026-12-02T183400Z.json",
+      "generated_at": "2026-12-02T18:34:00Z",
+      "market_captured_at": "2026-12-02T18:34:00.720Z",
+      "commodity_count": 19,
+      "commodities_with_books": 19,
+      "pricing_status": "ok",
+      "volume_status": "partial"
+    },
+    {
+      "path": "snapshots/recent/2026-12-02T183323Z.json",
+      "generated_at": "2026-12-02T18:33:23Z",
+      "market_captured_at": "2026-12-02T18:33:23.590Z",
+      "commodity_count": 19,
+      "commodities_with_books": 0,
+      "pricing_status": "missing",
+      "volume_status": "unavailable"
+    },
+    {
+      "path": "snapshots/recent/2026-12-02T181900Z.json",
+      "generated_at": "2026-12-02T18:19:00Z",
+      "market_captured_at": "2026-12-02T18:19:00.686Z",
+      "commodity_count": 19,
+      "commodities_with_books": 19,
+      "pricing_status": "ok",
+      "volume_status": "partial"
+    },
+    {
+      "path": "snapshots/recent/2026-12-02T181823Z.json",
+      "generated_at": "2026-12-02T18:18:23Z",
+      "market_captured_at": "2026-12-02T18:18:23.580Z",
+      "commodity_count": 19,
+      "commodities_with_books": 0,
+      "pricing_status": "missing",
+      "volume_status": "unavailable"
+    },
+    {
+      "path": "snapshots/recent/2026-12-02T180400Z.json",
+      "generated_at": "2026-12-02T18:04:00Z",
+      "market_captured_at": "2026-12-02T18:04:00.660Z",
+      "commodity_count": 19,
+      "commodities_with_books": 19,
+      "pricing_status": "ok",
+      "volume_status": "partial"
+    },
+    {
+      "path": "snapshots/recent/2026-12-02T180323Z.json",
+      "generated_at": "2026-12-02T18:03:23Z",
+      "market_captured_at": "2026-12-02T18:03:23.582Z",
+      "commodity_count": 19,
+      "commodities_with_books": 0,
+      "pricing_status": "missing",
+      "volume_status": "unavailable"
+    },
+    {
+      "path": "snapshots/recent/2026-12-02T174900Z.json",
+      "generated_at": "2026-12-02T17:49:00Z",
+      "market_captured_at": "2026-12-02T17:49:00.719Z",
+      "commodity_count": 19,
+      "commodities_with_books": 19,
+      "pricing_status": "ok",
+      "volume_status": "partial"
+    },
+    {
+      "path": "snapshots/recent/2026-12-02T174823Z.json",
+      "generated_at": "2026-12-02T17:48:23Z",
+      "market_captured_at": "2026-12-02T17:48:23.588Z",
+      "commodity_count": 19,
+      "commodities_with_books": 0,
+      "pricing_status": "missing",
+      "volume_status": "unavailable"
+    },
+    {
+      "path": "snapshots/recent/2026-12-02T173400Z.json",
+      "generated_at": "2026-12-02T17:34:00Z",
+      "market_captured_at": "2026-12-02T17:34:00.697Z",
+      "commodity_count": 19,
+      "commodities_with_books": 19,
+      "pricing_status": "ok",
+      "volume_status": "partial"
+    },
+    {
+      "path": "snapshots/recent/2026-12-02T173323Z.json",
+      "generated_at": "2026-12-02T17:33:23Z",
+      "market_captured_at": "2026-12-02T17:33:23.596Z",
+      "commodity_count": 19,
+      "commodities_with_books": 0,
+      "pricing_status": "missing",
+      "volume_status": "unavailable"
+    },
+    {
+      "path": "snapshots/recent/2026-12-02T171900Z.json",
+      "generated_at": "2026-12-02T17:19:00Z",
+      "market_captured_at": "2026-12-02T17:19:00.667Z",
+      "commodity_count": 19,
+      "commodities_with_books": 19,
+      "pricing_status": "ok",
+      "volume_status": "partial"
+    },
+    {
+      "path": "snapshots/recent/2026-12-02T171823Z.json",
+      "generated_at": "2026-12-02T17:18:23Z",
+      "market_captured_at": "2026-12-02T17:18:23.571Z",
+      "commodity_count": 19,
+      "commodities_with_books": 0,
+      "pricing_status": "missing",
+      "volume_status": "unavailable"
+    },
+    {
+      "path": "snapshots/recent/2026-12-02T170400Z.json",
+      "generated_at": "2026-12-02T17:04:00Z",
+      "market_captured_at": "2026-12-02T17:04:00.734Z",
+      "commodity_count": 19,
+      "commodities_with_books": 19,
+      "pricing_status": "ok",
+      "volume_status": "partial"
+    },
+    {
+      "path": "snapshots/recent/2026-12-02T170323Z.json",
+      "generated_at": "2026-12-02T17:03:23Z",
+      "market_captured_at": "2026-12-02T17:03:23.627Z",
+      "commodity_count": 19,
+      "commodities_with_books": 0,
+      "pricing_status": "missing",
+      "volume_status": "unavailable"
+    },
+    {
+      "path": "snapshots/recent/2026-12-02T164900Z.json",
+      "generated_at": "2026-12-02T16:49:00Z",
+      "market_captured_at": "2026-12-02T16:49:00.705Z",
+      "commodity_count": 19,
+      "commodities_with_books": 19,
+      "pricing_status": "ok",
+      "volume_status": "partial"
+    },
+    {
+      "path": "snapshots/recent/2026-12-02T164823Z.json",
+      "generated_at": "2026-12-02T16:48:23Z",
+      "market_captured_at": "2026-12-02T16:48:23.574Z",
+      "commodity_count": 19,
+      "commodities_with_books": 0,
+      "pricing_status": "missing",
+      "volume_status": "unavailable"
+    },
     {
       "path": "snapshots/recent/2026-12-02T163400Z.json",
       "generated_at": "2026-12-02T16:34:00Z",
